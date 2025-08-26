@@ -1,0 +1,47 @@
+export const Languages = [
+    {
+        name:"HTML",
+        backgroundColor:"#E44D26",
+        color:"#f1f1f1ff",
+    },
+    {
+        name:"CSS",
+        backgroundColor:" #1572B6",
+        color:"#ffffffff",
+    },
+    {
+        name:"JavaScript", 
+        backgroundColor:"#F7DF1E",
+        color:"#141212ff",
+    },
+    {
+        name:"React",
+        backgroundColor:"#61DAFB" ,
+        color:"#080505ff",
+    },
+    {
+        name:"TypeScript",
+        backgroundColor:"#CC6699",
+        color:"#f4eeeeff",
+    },
+    {
+        name:"Python",
+        backgroundColor:"#FFD43B",
+        color:"#080505ff",
+    },
+    {
+        name:"Node.js",
+        backgroundColor:"#68A063",
+        color:"#f8f2f2ff",
+    },
+    {
+        name:"JAVA",
+        backgroundColor:"#275e85ff",
+        color:"#f6f2f2ff",
+    },
+    {
+        name:"Assembly",
+        backgroundColor:"#E44D26",
+        color:"#f2f0f0ff",
+    }
+]
